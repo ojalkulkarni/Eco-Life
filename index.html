@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoLife - learn simple ways to protect our planet.">
+  <title>EcoLife | Environmental Awareness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="EcoLife home">🌿 EcoLife</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#home">Home</a><a href="#issues">Issues</a><a href="#tips">Eco Tips</a>
+      <a href="#recycling">Recycling</a><a href="#quiz">Quiz</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <button id="themeToggle" class="button button-small" type="button">🌙 Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Small actions. Big impact.</p>
+        <h1>Make Earth a <span>greener place</span></h1>
+        <p>Discover environmental challenges and learn simple ways to build a cleaner, healthier future.</p>
+        <div class="button-row">
+          <a class="button" href="#tips">Explore eco tips</a>
+          <a class="button button-outline" href="#issues">Learn about the issues</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <p class="eyebrow">Welcome to EcoLife</p>
+      <h2>Our planet needs our care</h2>
+      <p class="section-lead">Environmental awareness helps us understand how our choices affect nature. Start with one positive habit and encourage others to do the same.</p>
+      <div class="stats-grid">
+        <article class="stat-card"><span>🌳</span><h3>Protect nature</h3><p>Care for forests, wildlife and green spaces.</p></article>
+        <article class="stat-card"><span>💧</span><h3>Save resources</h3><p>Use water and energy thoughtfully.</p></article>
+        <article class="stat-card"><span>♻️</span><h3>Reduce waste</h3><p>Reuse items and recycle correctly.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="issues">
+      <p class="eyebrow">Understand the challenge</p>
+      <h2>Major environmental issues</h2>
+      <p class="section-lead">Learn what these issues mean and why protecting the environment matters.</p>
+      <div class="toolbar">
+        <input id="issueSearch" type="search" placeholder="Search environmental issues..." aria-label="Search issues">
+        <select id="issueFilter" aria-label="Filter issues">
+          <option value="all">All issues</option><option value="pollution">Pollution</option><option value="climate">Climate</option><option value="nature">Nature</option>
+        </select>
+      </div>
+      <div class="card-grid" id="issueGrid">
+        <article class="info-card issue-card" data-category="pollution" data-search="air pollution smoke vehicles factories"><div class="card-icon">🌫️</div><h3>Air pollution</h3><p>Harmful gases and particles can affect health and ecosystems.</p><details><summary>Read more</summary><p>Cleaner transport, energy efficiency and greener cities can help reduce air pollution.</p></details></article>
+        <article class="info-card issue-card" data-category="pollution" data-search="water pollution rivers oceans plastic"><div class="card-icon">🌊</div><h3>Water pollution</h3><p>Waste and chemicals can contaminate rivers, lakes and oceans.</p><details><summary>Read more</summary><p>Dispose of waste properly and avoid putting oils or chemicals down drains.</p></details></article>
+        <article class="info-card issue-card" data-category="climate" data-search="climate change global warming greenhouse gases"><div class="card-icon">🌡️</div><h3>Climate change</h3><p>Long-term changes in climate affect weather, habitats and communities.</p><details><summary>Read more</summary><p>Saving energy, using cleaner power and protecting forests are important responses.</p></details></article>
+        <article class="info-card issue-card" data-category="nature" data-search="deforestation forests trees habitat"><div class="card-icon">🌲</div><h3>Deforestation</h3><p>Removing forests can destroy habitats and reduce biodiversity.</p><details><summary>Read more</summary><p>Protecting forests, restoring damaged areas and choosing responsible products can help.</p></details></article>
+        <article class="info-card issue-card" data-category="nature" data-search="biodiversity wildlife endangered species"><div class="card-icon">🦋</div><h3>Biodiversity loss</h3><p>Plants and animals need healthy habitats to survive and thrive.</p><details><summary>Read more</summary><p>Protect habitats, avoid disturbing wildlife and support conservation projects.</p></details></article>
+      </div>
+      <p id="noIssues" class="empty-state" hidden>No matching issues found.</p>
+    </section>
+
+    <section class="section" id="tips">
+      <p class="eyebrow">Everyday actions</p><h2>Simple eco-friendly tips</h2>
+      <p class="section-lead">A few small habits can make a positive difference when many people practise them.</p>
+      <div class="card-grid">
+        <article class="info-card"><div class="card-icon">🛍️</div><h3>Carry reusables</h3><p>Bring a reusable bag and water bottle when you go out.</p></article>
+        <article class="info-card"><div class="card-icon">💡</div><h3>Save electricity</h3><p>Switch off lights and devices when they are not needed.</p></article>
+        <article class="info-card"><div class="card-icon">🚲</div><h3>Choose greener travel</h3><p>Walk, cycle or use public transport when practical and safe.</p></article>
+        <article class="info-card"><div class="card-icon">🌱</div><h3>Grow plants</h3><p>Care for suitable native plants in your home or community.</p></article>
+        <article class="info-card"><div class="card-icon">🚰</div><h3>Use water wisely</h3><p>Turn off taps when not in use and report leaks to an adult or building manager.</p></article>
+        <article class="info-card"><div class="card-icon">🍃</div><h3>Waste less food</h3><p>Plan meals and store food properly to reduce avoidable waste.</p></article>
+      </div>
+      <div class="tip-box"><p id="dailyTip">Click the button for a little eco inspiration.</p><button class="button" id="tipButton" type="button">Show me a tip</button></div>
+    </section>
+
+    <section class="section section-soft" id="recycling">
+      <p class="eyebrow">Give materials another life</p><h2>Recycling basics</h2>
+      <p class="section-lead">Local recycling rules vary, so check the guidance from your local waste service before sorting items.</p>
+      <div class="card-grid">
+        <article class="info-card"><div class="card-icon">📄</div><h3>Paper and cardboard</h3><p>Keep recyclable paper clean and dry. Remove food-soiled pieces where required.</p></article>
+        <article class="info-card"><div class="card-icon">🥫</div><h3>Metal cans</h3><p>Empty cans and follow local instructions for rinsing and sorting.</p></article>
+        <article class="info-card"><div class="card-icon">🍾</div><h3>Glass</h3><p>Sort glass only where accepted, and handle broken glass carefully with adult help.</p></article>
+        <article class="info-card"><div class="card-icon">🧴</div><h3>Plastic</h3><p>Check the accepted plastic types; not every plastic item is recyclable everywhere.</p></article>
+      </div>
+      <button class="button" id="recycleButton" type="button">Show a recycling reminder</button>
+      <p id="recycleMessage" class="inline-message" aria-live="polite"></p>
+    </section>
+
+    <section class="section" id="quiz">
+      <p class="eyebrow">Test what you learned</p><h2>Eco knowledge quiz</h2>
+      <div class="quiz-panel">
+        <div class="quiz-top"><span id="quizProgress">Question 1 of 5</span><span id="quizScore">Score: 0</span></div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        <h3 id="questionText">Ready to test your eco knowledge?</h3>
+        <div id="answerOptions" class="answer-options"></div>
+        <p id="quizFeedback" class="inline-message" aria-live="polite"></p>
+        <div class="button-row"><button class="button" id="startQuiz" type="button">Start quiz</button><button class="button" id="nextQuestion" type="button" hidden>Next question</button><button class="button button-outline" id="restartQuiz" type="button" hidden>Restart</button></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="gallery">
+      <p class="eyebrow">Nature in focus</p><h2>Environmental gallery</h2>
+      <p class="section-lead">A reminder of the natural places and living things worth protecting.</p>
+      <div class="gallery-grid">
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=85" aria-label="View forest photograph"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="Sunlight passing through a green forest"></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85" aria-label="View ocean photograph"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80" alt="Blue ocean waves"></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85" aria-label="View sunrise photograph"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80" alt="Sunrise over a green landscape"></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1400&q=85" aria-label="View wildlife photograph"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=700&q=80" alt="Wild deer in a natural landscape"></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=85" aria-label="View plant photograph"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=80" alt="Small green plants growing"></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1400&q=85" aria-label="View tree canopy photograph"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=700&q=80" alt="Looking up into a leafy tree canopy"></button>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">Get involved</p><h2>Contact us</h2>
+      <p class="section-lead">Have a suggestion or a question about this project? Send a message below.</p>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Your name</label><input id="name" name="name" type="text" required maxlength="70" placeholder="Enter your name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com">
+        <label for="subject">Subject</label><input id="subject" name="subject" type="text" required maxlength="100" placeholder="Message subject">
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="1000" placeholder="Write your message..."></textarea>
+        <button class="button" type="submit">Submit message</button>
+        <p id="formMessage" class="inline-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home">🌿 EcoLife</a><p>Learn, act and inspire a greener tomorrow.</p><p>© <span id="year"></span> EcoLife Environmental Awareness Project</p></footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <dialog id="lightbox" class="lightbox"><button id="closeLightbox" class="lightbox-close" type="button" aria-label="Close image">×</button><img id="lightboxImage" src="" alt="Expanded gallery photograph"></dialog>
+</body>
+</html>
